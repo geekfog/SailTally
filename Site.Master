@@ -10,11 +10,11 @@
         <title>SailTally</title>
 
         <link href="~/Styles/bootstrap.min.css" rel="stylesheet" type="text/css"/>
-        <link href="~/Styles/jquery-ui-1.11.1.custom.min.css" rel="stylesheet" type="text/css"/>
+        <link href="~/Styles/jquery-ui-1.14.1.min.css" rel="stylesheet" type="text/css"/>
         <link href="~/Styles/sailtally.min.css" rel="stylesheet" type="text/css"/>
 
-        <script type="text/javascript" src="<%= Page.ResolveClientUrl("~/Scripts/jquery-1.10.2.min.js") %>"></script>
-        <script type="text/javascript" src="<%= Page.ResolveClientUrl("~/Scripts/jquery-ui-1.11.1.custom.min.js") %>"></script>
+        <script type="text/javascript" src="<%= Page.ResolveClientUrl("~/Scripts/jquery-3.7.1.min.js") %>"></script>
+        <script type="text/javascript" src="<%= Page.ResolveClientUrl("~/Scripts/jquery-ui-1.14.1.min.js") %>"></script>
         <script type="text/javascript" src="<%= Page.ResolveClientUrl("~/Scripts/bootstrap.min.js") %>"></script>
         <script type="text/javascript" src="<%= Page.ResolveClientUrl("~/Scripts/sailtally.min.js") %>"></script>
         <script async src="https://www.googletagmanager.com/gtag/js?id=<%= GetGoogleId() %>"></script>
@@ -33,7 +33,7 @@
     </head>
     <body>
        <form runat="server">  
-            <div class="navbar navbar-inverse navbar-fixed-top">
+            <div class="navbar navbar-fixed-top">
                 <div class="container">
                     <div class="navbar-header">
                         <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">

@@ -1,5 +1,5 @@
 # Introduction 
-SailTally is a 100% donated custom developed application for the Minnetonka Yacht Club (MYC) one design sailboat racing, initially put into service for the 2010 season.  Significant development improvements have been completed over the years since then, including mobile responsive support.  The UX is old school, but effective.
+SailTally is a 100% donated custom developed application for the Minnetonka Yacht Club (MYC) one design sailboat racing, initially put into service for the 2010 season.  Significant development improvements have been completed over the years since then, including mobile responsive support.  The UX is old school, but was effective at the time.
 
 One of the key benefits of SailTally is its support for multiple series being scored for a single fleet’s race.  If a fleet has a race and the scoring of that race needs to influence one or more series for the single race, the scorer only needs to enter in the results once.
 
@@ -10,7 +10,7 @@ While a scorer is entering results, visitors will still see the old results.  On
 Whether you sail for pleasure or racing competitively, be sure to keep it happy.
 
 # About the Authors
-At the time this project was started, Hans Dickel was the founder of Aeriden LLC, a Microsoft partner focused on web development and software services on the .NET Platform and DevOps.  Having been an avid one-design sailor (C Scow, E Scow, Melges 17, A Scow, Sonar, and a mix of larger boats) and volunteer for the MYC (donating IT services, hosting, software development, former board member and flag officer), this project was developed as part of donating to the club.
+At the time this project was started, Hans Dickel was the founder of Aeriden LLC, a Microsoft partner focused on web development and software services on the .NET Platform and DevOps.  Having been an avid one-design sailor (C Scow, E Scow, Melges 17, A Scow, Sonar, and a mix of larger boats) and volunteer for the MYC (donating IT services, hosting, software engineering including development, former board member and flag officer), this project was developed as part of donating to the club.
 
 # Database Schema
 View the PDF document of the [DB Schema](/Setup/SailTally%20DB%20Schema.pdf).
@@ -18,15 +18,17 @@ View the PDF document of the [DB Schema](/Setup/SailTally%20DB%20Schema.pdf).
 # Installation
 ## Deployment Requirements
 
-- .NET Framework 4.6.1+
-- One of the following databases:
-    - Microsoft SQL Server 2012+ with sql authentication enabled or Integration Authentication using an IIS Application Pool account
-    - Azure DB v12+ with sql authentication
-- Internet information Server (IIS) 7.0+
-- Visual Studio 2017+
+- .NET Framework 4.8
+- One of the following databases in production:
+    - Microsoft SQL Server 2012 or newer with SQL authentication enabled or Integration Authentication using an IIS Application Pool account
+    - Azure DB v12 or later with SQL authentication
+- Internet information Server (IIS) 7.0 or newer
+- Visual Studio 2022
+    - Bundle & Minifier 2022+ Extension (to minify CSS and JS files)
+
 - C#
 - ASP.NET Webforms
-- LINQ to sql via Entity Framework
+- LINQ to SQL via Entity Framework
 
 ## Pre-Installation Preparation
 If upgrading an existing system, make sure to backup the website, database, and their settings as appropriate prior to performing the upgrade.
@@ -72,9 +74,11 @@ Setup SailTally in a development environment to get an understanding on its conf
 # The Future
 It is good to have dreams.
 
-There is an eye to replace this solution with a ASP.NET Core 3.1 MVC (or Razor) version of the application.  Or hold out for .NET 5.
+There had been an eye to replace this solution with a ASP.NET Core 3.1 MVC (or Razor) version of the application. Or hold out for .NET 5. 
 
-A redesigned UX is a must with support for mobile or tablet touch, while still support the mouse and keyboard.  The ultimate desirable library is TBD, although there is an eye towards Blazor for client-side interactions.
+A redesigned UX is a must with support for mobile or tablet touch, while still support the mouse and keyboard.  The ultimate desirable library is TBD, although there is an eye towards Blazor.
+
+Well, this ship has passed. It is now 2025. It would be better to re-write the app in modern technologies or us Copilot to migrate using AI-based tools.
 
 # Contributors
 - Hans Dickel: primary development contributor.
@@ -87,7 +91,7 @@ A redesigned UX is a must with support for mobile or tablet touch, while still s
 
 # Version History
 **Version 1.2.2** (November 12, 2025)
-Upgrade to .NET Framework 4.8 (from 4.6.1 which has been obsoleted).
+Upgrade to .NET Framework 4.8 (from 4.6.1 which has been obsoleted). Upgrade jQuery and jQuery UI.
 
 **Version 1.2.1**
 Update Google Analytics support, code cleanup.

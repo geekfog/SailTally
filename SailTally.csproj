@@ -91,11 +91,10 @@
     <None Include="Properties\PublishProfiles\Release-Pipelines.pubxml" />
     <None Include="PublishStage.ps1" />
     <Content Include="README.md" />
-    <None Include="Scripts\jquery-1.10.2.intellisense.js" />
-    <Content Include="Scripts\jquery-1.10.2.js" />
-    <Content Include="Scripts\jquery-1.10.2.min.js" />
-    <Content Include="Scripts\jquery-ui-1.11.1.custom.js" />
-    <Content Include="Scripts\jquery-ui-1.11.1.custom.min.js" />
+    <Content Include="Scripts\jquery-3.7.1.js" />
+    <Content Include="Scripts\jquery-3.7.1.min.js" />
+    <Content Include="Scripts\jquery-ui-1-14-1.js" />
+    <Content Include="Scripts\jquery-ui-1-14-1.min.js" />
     <Content Include="Scripts\sailtally.js" />
     <Content Include="Scripts\sailtally.min.js">
       <DependentUpon>sailtally.js</DependentUpon>
@@ -104,10 +103,8 @@
     <Content Include="Site.Master" />
     <Content Include="Styles\bootstrap.css" />
     <Content Include="Styles\bootstrap.min.css" />
-    <Content Include="Styles\cosmo.bootstrap.css" />
-    <Content Include="Styles\cosmo.bootstrap.min.css" />
-    <Content Include="Styles\jquery-ui-1.11.1.custom.css" />
-    <Content Include="Styles\jquery-ui-1.11.1.custom.min.css" />
+    <Content Include="Styles\jquery-ui-1-14-1.css" />
+    <Content Include="Styles\jquery-ui-1-14-1.min.css" />
     <Content Include="Styles\original.bootstrap.css" />
     <Content Include="Styles\original.bootstrap.min.css" />
     <Content Include="DisplayRace.aspx" />
@@ -155,8 +152,8 @@
     <Content Include="Web.Release.config">
       <DependentUpon>Web.config</DependentUpon>
     </Content>
-    <Content Include="Scripts\jquery-1.10.2.min.map" />
     <Content Include="Setup\SailTally DB Schema.pdf" />
+    <Content Include="Scripts\jquery-3.7.1.min.map" />
     <None Include="Web.Source.config" />
   </ItemGroup>
   <ItemGroup>

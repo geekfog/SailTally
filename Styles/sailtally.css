@@ -29,6 +29,36 @@ body {
     white-space: normal;
 }
 
+.navbar-fixed-top {
+    background-color: rgb(51, 122, 183);
+}
+
+.navbar-nav {
+    color: #ffffff;
+}
+
+.navbar-brand {
+    color: #ffffff;
+}
+
+.navbar-nav > li > a {
+    color: #ffffff;
+    border-color: rgb(51, 122, 183);
+}
+
+    .navbar-nav > li > a:hover, .nav .open > a:hover, .nav .open > a:focus {
+        background-color: #000;
+    }
+
+.dropdown-menu > li > a:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.nav .open > a {
+    background-color: rgb(51, 122, 183);
+} 
+
 /* Set widths on the form inputs since otherwise they're 100% wide */
 input[type="text"],
 input[type="password"],
